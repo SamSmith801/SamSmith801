@@ -1,20 +1,29 @@
 # Hi, I'm Samantha
 
-Founder building SaaS for local media (AdSpace) and auto dealerships (FixedOpsHQ).
+I build software for people-powered industries: music festivals, live events, and the hands-on businesses where the work gets done by crews, technicians and teams, not by a dashboard.
 
-## What I'm Building
+Most software is built by people who've never done the job. I start with the humans: how they actually work, where their day breaks down, and what they need in front of them to do it well. Then I design and build the system around them.
 
-**[AdSpace](https://ad-space.io)** -- Marketplace where small businesses can browse and book local media ad placements (alt-weeklies, radio, magazines) without talking to a salesperson. OpenTable for local advertising.
+## What I'm building
 
-**[FixedOpsHQ](https://fixedopshq.com)** -- Real-time KPI dashboard for car dealership service departments. Turns scattered DMS data into daily accountability scoreboards.
+**[Fixed Ops HQ](https://fixedopshq.com)** · Co-Founder & Head of Product
+Software for car dealership service and parts departments. Turns dealership data into daily scoreboards, advisor performance reports and shop-floor TV displays, and supports warranty reimbursement filings.
+
+**[AdSpace](https://ad-space.io)** · Founder
+Connects advertisers with local media. The Discover page lists more than 9,000 local newspapers, magazines, campus papers and news sites across all 50 states, so a business can pick its outlets and send one brief.
+
+**Festival operations tools**
+Guest services and volunteer systems prototyped while directing those programs at Kilby Block Party and Redwest Music Festival.
 
 ## Background
 
-- 15+ years across hospitality, media, government, and tech (Tesla, Sundance, Salt Lake City Weekly, SLC Mayor's Office)
-- Built and ran events from 200-person premieres to 20,000+ attendee festivals
-- Founder of Mind The Gap Festival; Chapter Chair, Women in Music Utah
-- BS Business Administration, Marketing -- Western Governors University
+- 15+ years in operations, events and marketing: Tesla, Sundance Institute, Salt Lake City Weekly, Salt Lake City Arts Council
+- Guest Services & Volunteer Director, Kilby Block Party and Redwest Music Festival
+- Founder & Festival Director, Mind The Gap Fest, launched with Live Nation: 4,000+ attendees, 18 artists
+- BS Business Administration, Marketing, Western Governors University
 
 ## Stack
 
-Next.js 15 / React 19 / Neon PostgreSQL / Vercel
+TypeScript / Next.js / React / Postgres (Neon) / Drizzle / Tailwind / Stripe / Vercel
+
+[LinkedIn](https://www.linkedin.com/in/samanthasmith801/)
