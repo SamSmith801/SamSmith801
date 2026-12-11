@@ -6,13 +6,13 @@ Most software is built by people who've never done the job. I start with the hum
 
 ## What I'm building
 
-**[Fixed Ops HQ](https://fixedopshq.com)** · Co-Founder & Head of Product
+**[Fixed Ops HQ](https://fixedopshq.com)** · Co-Founder & Head of Product · 
 Software for car dealership service and parts departments. Turns dealership data into daily scoreboards, advisor performance reports and shop-floor TV displays, and supports warranty reimbursement filings.
 
-**[AdSpace](https://ad-space.io)** · Founder
+**[AdSpace](https://ad-space.io)** · Founder · 
 Connects advertisers with local media. The Discover page lists more than 9,000 local newspapers, magazines, campus papers and news sites across all 50 states, so a business can pick its outlets and send one brief.
 
-**[Voluntix](https://voluntix.io)** · Founder
+**[Voluntix](https://voluntix.io)** · Founder · 
 Runs a volunteer or street team program in one place for festivals, venues and promoters: applications, shifts, check-in, and the tickets people earn for showing up. Built from directing guest services and volunteer programs at Kilby Block Party and Redwest Music Festival. Now opening early access.
 
 ## Background
