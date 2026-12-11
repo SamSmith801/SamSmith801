@@ -1,6 +1,6 @@
 # Hi, I'm Samantha
 
-I build software for people-powered industries: music festivals, live events, and the hands-on businesses where the work gets done by crews, technicians and teams, not by a dashboard.
+I build software for people-powered industries: media companies, music festivals, and the trades, where the work gets done by crews, technicians and teams, not by a dashboard.
 
 Most software is built by people who've never done the job. I start with the humans: how they actually work, where their day breaks down, and what they need in front of them to do it well. Then I design and build the system around them.
 
