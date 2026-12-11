@@ -12,8 +12,8 @@ Software for car dealership service and parts departments. Turns dealership data
 **[AdSpace](https://ad-space.io)** · Founder
 Connects advertisers with local media. The Discover page lists more than 9,000 local newspapers, magazines, campus papers and news sites across all 50 states, so a business can pick its outlets and send one brief.
 
-**Festival operations tools**
-Guest services and volunteer systems prototyped while directing those programs at Kilby Block Party and Redwest Music Festival.
+**[Voluntix](https://voluntix.io)** · Founder
+Runs a volunteer or street team program in one place for festivals, venues and promoters: applications, shifts, check-in, and the tickets people earn for showing up. Built from directing guest services and volunteer programs at Kilby Block Party and Redwest Music Festival. Now opening early access.
 
 ## Background
 
